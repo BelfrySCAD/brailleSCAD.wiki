@@ -12,9 +12,9 @@ To use, add the following lines to the beginning of your file:
 ## File Contents
 
 1. [Section: Braille Overview and Printing](#section-braille-overview-and-printing)
-    - [`braille()`](#module-braille) – Create braille dots for a text string with transcription to contracted braille.
-    - [`braille_unicode()`](#function-braille_unicode)
-    - [`braille_transcribe()`](#function-braille_transcribe)
+    - [`braille()`](#module-braille) – Create braille dots for a text string with transcription to contracted braille. <sup title="Can return geometry.">[<abbr>Geom</abbr>]</sup>
+    - [`braille_unicode()`](#function-braille_unicode) – Convert unicode braille to a braille dots list <sup title="Can return list of braille dots.">[<abbr>Dots</abbr>]</sup>
+    - [`braille_transcribe()`](#function-braille_transcribe) – Transcribe English text into braille dots <sup title="Can return list of braille dots.">[<abbr>Dots</abbr>]</sup>
 
 
 ## Section: Braille Overview and Printing
@@ -36,9 +36,26 @@ One way to refer to a braille character is to list its dots numerically.  In thi
 you can do that by giving a string like "245" or a number like 1246, which specifies
 which dots are present in the character.  The number zero indicates an empty cell with no dots.
 
+One might expect a simple mapping between text in a language like English and
+the braille characters.  But the situation is much more complex.  Braille takes
+up a lot of space so to make texts and books smaller, the convention of using
+braille "contractions" was developed.    These contractions replace longer
+strings of letters like "ing" with their own symbol, 346 in the case of "ing".
+The use of contractions various with language and may be complicated by rules
+about when exactly contractions can or cannot be used.
+
+This library takes contraction rules from a standard braille library called liblouis
+and uses those rules to produce the contracted form ("grade 2") of US English braille,
+EBAE (English Braile American Edition).  It may eventually be possible to add other
+languages or UEB (Unified English Braille).
+
+Printing braille dots with a FDM printer is challenging.  The dots are very small
+so in a horizontal layout, stringing tends to be a severe problem, and the dots develop
+undesirable sharp tips.  Printing vertically appears to be much easier.
+
 ### Module: braille()
 
-**Synopsis:** Create braille dots for a text string with transcription to contracted braille.
+**Synopsis:** Create braille dots for a text string with transcription to contracted braille. <sup title="Can return geometry.">[<abbr>Geom</abbr>]</sup>
 
 **Usage:** 
 
@@ -194,9 +211,11 @@ position texts together horizontally or vertically and the spacing should be cor
 
 ### Function: braille\_unicode()
 
+**Synopsis:** Convert unicode braille to a braille dots list <sup title="Can return list of braille dots.">[<abbr>Dots</abbr>]</sup>
+
 **Usage:** 
 
-- braille_unicode(str)
+- braille_dots = braille_unicode(str);
 
 **Description:** 
 
@@ -216,6 +235,8 @@ for display with [`braille()`](#module-braille) using the "dots" method.
 ---
 
 ### Function: braille\_transcribe()
+
+**Synopsis:** Transcribe English text into braille dots <sup title="Can return list of braille dots.">[<abbr>Dots</abbr>]</sup>
 
 **Usage:** 
 

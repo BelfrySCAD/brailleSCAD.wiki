@@ -6,7 +6,7 @@ An index of Functions, Modules, and Constants by name.
 
 ## B
 
-- [`braille()`](braille.scad#module-braille) Mod – Create braille dots for a text string with transcription to contracted braille.
-- [`braille_transcribe()`](braille.scad#function-braille_transcribe) Func
-- [`braille_unicode()`](braille.scad#function-braille_unicode) Func
+- [`braille()`](braille.scad#module-braille) Mod – Create braille dots for a text string with transcription to contracted braille. <sup title="Can return geometry.">[<abbr>Geom</abbr>]</sup>
+- [`braille_transcribe()`](braille.scad#function-braille_transcribe) Func – Transcribe English text into braille dots <sup title="Can return list of braille dots.">[<abbr>Dots</abbr>]</sup>
+- [`braille_unicode()`](braille.scad#function-braille_unicode) Func – Convert unicode braille to a braille dots list <sup title="Can return list of braille dots.">[<abbr>Dots</abbr>]</sup>
 
