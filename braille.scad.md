@@ -142,18 +142,18 @@ position texts together horizontally or vertically and the spacing should be cor
 
 **Example 5:** 
 
-<img align="left" alt="braille() Example 5" src="images/braille/braille_5.png" width="480" height="360">
-
-<br clear="all" />
+<img align="left" alt="braille() Example 5" src="images/braille/braille_5.png" width="320" height="240">
 
     include <BOSL2/std.scad>
     include <en-us-g2.scad>
     include <braille.scad>
     braille("The value 44 is smaller than 132.", $fn=22);
 
+<br clear="all" /><br/>
+
 **Example 6:** 
 
-<img align="left" alt="braille() Example 6" src="images/braille/braille_6.png" width="480" height="360">
+<img align="left" alt="braille() Example 6" src="images/braille/braille_6.png" width="320" height="240">
 
     include <BOSL2/std.scad>
     include <en-us-g2.scad>
@@ -164,7 +164,7 @@ position texts together horizontally or vertically and the spacing should be cor
 
 **Example 7:** 
 
-<img align="left" alt="braille() Example 7" src="images/braille/braille_7.png" width="480" height="360">
+<img align="left" alt="braille() Example 7" src="images/braille/braille_7.png" width="320" height="240">
 
     include <BOSL2/std.scad>
     include <en-us-g2.scad>
