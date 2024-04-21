@@ -142,36 +142,36 @@ position texts together horizontally or vertically and the spacing should be cor
 
 **Example 5:** 
 
-<img align="left" alt="braille() Example 5" src="images/braille/braille_5.png" width="320" height="240">
+<img align="left" alt="braille() Example 5" src="images/braille/braille_5.png" width="640" height="480">
+
+<br clear="all" />
 
     include <BOSL2/std.scad>
     include <en-us-g2.scad>
     include <braille.scad>
     braille("The value 44 is smaller than 132.", $fn=22);
 
-<br clear="all" /><br/>
-
 **Example 6:** 
 
-<img align="left" alt="braille() Example 6" src="images/braille/braille_6.png" width="320" height="240">
+<img align="left" alt="braille() Example 6" src="images/braille/braille_6.png" width="640" height="480">
+
+<br clear="all" />
 
     include <BOSL2/std.scad>
     include <en-us-g2.scad>
     include <braille.scad>
     braille("Look look LOOK LOOk", $fn=22);
 
-<br clear="all" /><br/>
-
 **Example 7:** 
 
-<img align="left" alt="braille() Example 7" src="images/braille/braille_7.png" width="320" height="240">
+<img align="left" alt="braille() Example 7" src="images/braille/braille_7.png" width="640" height="480">
+
+<br clear="all" />
 
     include <BOSL2/std.scad>
     include <en-us-g2.scad>
     include <braille.scad>
     braille("Hello World! Information.",$fn=22);
-
-<br clear="all" /><br/>
 
 **Example 8:** Chaining together rows of braille with left-alignment, where each braile() object is a child of the one before.  Each row is in a different style.
 
