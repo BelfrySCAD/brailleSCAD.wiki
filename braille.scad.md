@@ -175,7 +175,7 @@ position texts together horizontally or vertically and the spacing should be cor
 
 **Example 8:** Chaining together rows of braille with left-alignment, where each braile() object is a child of the one before.  Each row is in a different style.
 
-<img align="left" alt="braille() Example 8" src="images/braille/braille_8.png" width="320" height="240">
+<img align="left" alt="braille() Example 8" src="images/braille/braille_8.png" width="480" height="360">
 
 <br clear="all" />
 
@@ -192,7 +192,9 @@ position texts together horizontally or vertically and the spacing should be cor
 
 **Example 9:** Attaching rows of braille to a face of a cube and then chaining rows with center alignment, where each braille() object is a child of the one before.  This orientation of braille prints better on FDM printers.
 
-<img align="left" alt="braille() Example 9" src="images/braille/braille_9.png" width="320" height="240">
+<img align="left" alt="braille() Example 9" src="images/braille/braille_9.png" width="480" height="360">
+
+<br clear="all" />
 
     include <BOSL2/std.scad>
     include <en-us-g2.scad>
@@ -204,8 +206,6 @@ position texts together horizontally or vertically and the spacing should be cor
           position(FWD)braille("Middle line",anchor=BACK)
           position(FWD)braille("Last!",anchor=BACK);
     }
-
-<br clear="all" /><br/>
 
 ---
 
