@@ -43,7 +43,7 @@ the braille characters.  But the situation is much more complex.  Braille takes
 up a lot of space so to make texts and books smaller, the convention of using
 braille "contractions" was developed.    These contractions replace longer
 strings of letters like "ing" with their own symbol, 346 in the case of "ing".
-The use of contractions various with language and may be complicated by rules
+The use of contractions varies with language and may be complicated by rules
 about when exactly contractions can or cannot be used.
 
 This library takes contraction rules from a standard braille library called liblouis
@@ -53,7 +53,8 @@ languages or UEB (Unified English Braille).
 
 Printing braille dots with a FDM printer is challenging.  The dots are very small
 so in a horizontal layout, stringing tends to be a severe problem, and the dots develop
-undesirable sharp tips.  Printing vertically appears to be much easier.
+undesirable sharp tips.  Printing vertically appears to be much easier.  In either case,
+it seems unlikely that ADA compliant output is possible.
 
 ## Section: Braille Modules and Functions
 
