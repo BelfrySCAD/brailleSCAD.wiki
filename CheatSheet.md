@@ -2,7 +2,7 @@
 
 ## LibFile: braille.scad
 
-### Section: Braille Overview and Printing
+### Section: Braille Modules and Functions
 
 ><code>[braille](braille.scad#module-braille)(text, [size=], [style=], [method=], [anchor=], [orient=], [spin=]) {ATTACHENTS};</code>  
 

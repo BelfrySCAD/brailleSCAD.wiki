@@ -6,12 +6,14 @@ Currently English Grade 2 braille (EBAE) is supported.
 To use, add the following lines to the beginning of your file:
 
     include <BOSL2/std.scad>
-    include <en-us-g2.scad>
-    include <braille.scad>
+    include <brailleSCAD/en-us-g2.scad>
+    include <brailleSCAD/braille.scad>
 
 ## File Contents
 
 1. [Section: Braille Overview and Printing](#section-braille-overview-and-printing)
+
+2. [Section: Braille Modules and Functions](#section-braille-modules-and-functions)
     - [`braille()`](#module-braille) – Create braille dots for a text string with transcription to contracted braille. <sup title="Can return geometry.">[<abbr>Geom</abbr>]</sup>
     - [`braille_unicode()`](#function-braille_unicode) – Convert unicode braille to a braille dots list <sup title="Can return list of braille dots.">[<abbr>Dots</abbr>]</sup>
     - [`braille_transcribe()`](#function-braille_transcribe) – Transcribe English text into braille dots <sup title="Can return list of braille dots.">[<abbr>Dots</abbr>]</sup>
@@ -52,6 +54,9 @@ languages or UEB (Unified English Braille).
 Printing braille dots with a FDM printer is challenging.  The dots are very small
 so in a horizontal layout, stringing tends to be a severe problem, and the dots develop
 undesirable sharp tips.  Printing vertically appears to be much easier.
+
+## Section: Braille Modules and Functions
+
 
 ### Module: braille()
 
@@ -103,8 +108,8 @@ position texts together horizontally or vertically and the spacing should be cor
 <br clear="all" />
 
     include <BOSL2/std.scad>
-    include <en-us-g2.scad>
-    include <braille.scad>
+    include <brailleSCAD/en-us-g2.scad>
+    include <brailleSCAD/braille.scad>
     braille("⠿⠺⠱ ⠞⠉⠀⠇",method="unicode", $fn=32);
 
 **Example 2:** 
@@ -114,8 +119,8 @@ position texts together horizontally or vertically and the spacing should be cor
 <br clear="all" />
 
     include <BOSL2/std.scad>
-    include <en-us-g2.scad>
-    include <braille.scad>
+    include <brailleSCAD/en-us-g2.scad>
+    include <brailleSCAD/braille.scad>
     braille([123456,1234,123456,15,123456],style="cone",method="dots",$fn=22);
 
 **Example 3:** 
@@ -125,8 +130,8 @@ position texts together horizontally or vertically and the spacing should be cor
 <br clear="all" />
 
     include <BOSL2/std.scad>
-    include <en-us-g2.scad>
-    include <braille.scad>
+    include <brailleSCAD/en-us-g2.scad>
+    include <brailleSCAD/braille.scad>
     braille(["245","145","","12", 134,346,"1","16"],style="cyl", method="dots", $fn=22);
 
 **Example 4:** 
@@ -134,8 +139,8 @@ position texts together horizontally or vertically and the spacing should be cor
 <img align="left" alt="braille() Example 4" src="images/braille/braille_4.png" width="480" height="360">
 
     include <BOSL2/std.scad>
-    include <en-us-g2.scad>
-    include <braille.scad>
+    include <brailleSCAD/en-us-g2.scad>
+    include <brailleSCAD/braille.scad>
     braille("This is a test.", $fn=22);
 
 <br clear="all" /><br/>
@@ -147,8 +152,8 @@ position texts together horizontally or vertically and the spacing should be cor
 <br clear="all" />
 
     include <BOSL2/std.scad>
-    include <en-us-g2.scad>
-    include <braille.scad>
+    include <brailleSCAD/en-us-g2.scad>
+    include <brailleSCAD/braille.scad>
     braille("The value 44 is smaller than 132.", $fn=22);
 
 **Example 6:** 
@@ -158,8 +163,8 @@ position texts together horizontally or vertically and the spacing should be cor
 <br clear="all" />
 
     include <BOSL2/std.scad>
-    include <en-us-g2.scad>
-    include <braille.scad>
+    include <brailleSCAD/en-us-g2.scad>
+    include <brailleSCAD/braille.scad>
     braille("Look look LOOK LOOk", $fn=22);
 
 **Example 7:** 
@@ -169,8 +174,8 @@ position texts together horizontally or vertically and the spacing should be cor
 <br clear="all" />
 
     include <BOSL2/std.scad>
-    include <en-us-g2.scad>
-    include <braille.scad>
+    include <brailleSCAD/en-us-g2.scad>
+    include <brailleSCAD/braille.scad>
     braille("Hello World! Information.",$fn=22);
 
 **Example 8:** Chaining together rows of braille with left-alignment, where each braile() object is a child of the one before.  Each row is in a different style.
@@ -180,8 +185,8 @@ position texts together horizontally or vertically and the spacing should be cor
 <br clear="all" />
 
     include <BOSL2/std.scad>
-    include <en-us-g2.scad>
-    include <braille.scad>
+    include <brailleSCAD/en-us-g2.scad>
+    include <brailleSCAD/braille.scad>
     $fn=22;
     cuboid([40, 38, 5]){
       fwd(3)right(4)
@@ -197,8 +202,8 @@ position texts together horizontally or vertically and the spacing should be cor
 <br clear="all" />
 
     include <BOSL2/std.scad>
-    include <en-us-g2.scad>
-    include <braille.scad>
+    include <brailleSCAD/en-us-g2.scad>
+    include <brailleSCAD/braille.scad>
     cuboid([70, 14, 34]){
       up(15)
         attach(FRONT)
@@ -226,8 +231,8 @@ for display with [`braille()`](#module-braille) using the "dots" method.
 **Example 1:** 
 
     include <BOSL2/std.scad>
-    include <en-us-g2.scad>
-    include <braille.scad>
+    include <brailleSCAD/en-us-g2.scad>
+    include <brailleSCAD/braille.scad>
     dots = braille_unicode("⠿⠺⠱ ⠞⠉⠀⠇");  // Produces [123456, 2456, 156, 0, 2345, 14, 0, 123]
 
 <br clear="all" /><br/>
@@ -252,8 +257,8 @@ Any unicode braille characters encountered in the in put are also translated to 
 **Example 1:** 
 
     include <BOSL2/std.scad>
-    include <en-us-g2.scad>
-    include <braille.scad>
+    include <brailleSCAD/en-us-g2.scad>
+    include <brailleSCAD/braille.scad>
     echo(braille_transcribe("This is a test."));  // Returns  [6, 1456, 0, 24, 234, 0, 1, 0, 2345, 15, 34, 256]
 
 <br clear="all" /><br/>
