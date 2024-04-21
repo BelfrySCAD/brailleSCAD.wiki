@@ -21,7 +21,7 @@ OpenSCAD code.
 
 ## Documentation
 
-[Documentation](TOC.md)
+[Documentation](TOC)
 
 ## Installation
 
